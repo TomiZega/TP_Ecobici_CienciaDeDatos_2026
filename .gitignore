@@ -1,8 +1,8 @@
 # Datos: se regeneran con python main.py (los reportes sí se suben)
 data/raw/*
 !data/raw/.gitkeep
-data/bronze/
-data/silver/
+data/bronze/*
+data/silver/*
 data/gold/*
 !data/gold/reportes/
 
