@@ -1,13 +1,15 @@
-# Datos: se regeneran con python main.py (los reportes sí se suben)
+# Datos generados: se ignora el contenido, pero se mantienen las carpetas (con .gitkeep)
 data/raw/*
 !data/raw/.gitkeep
-data/bronze/*
+
+data/bronze/recorridos/*
+!data/bronze/recorridos/.gitkeep
+data/bronze/usuarios/*
+!data/bronze/usuarios/.gitkeep
+
 data/silver/*
+!data/silver/.gitkeep
+
+# Gold: se ignoran las tablas, pero se suben los reportes
 data/gold/*
 !data/gold/reportes/
-
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
